@@ -1,0 +1,5 @@
+location,traffic_d1,traffic_d2,traffic_d3,traffic_d4,traffic_d5,traffic_d6,traffic_d7,aqi_d1,aqi_d2,aqi_d3,aqi_d4,aqi_d5,aqi_d6,aqi_d7
+Saddar,1200,1350,1280,1500,1420,1600,1550,95,105,110,125,118,130,120
+Commercial Market,950,1020,1100,980,1250,1180,1300,80,85,90,88,92,98,100
+Murree Road,1800,1950,2100,2050,2200,2300,2250,130,145,155,160,170,180,175
+Satellite Town,700,760,820,790,850,900,880,65,70,72,75,78,80,76
